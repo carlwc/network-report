@@ -1,0 +1,31 @@
+# ── Virtual environments ───────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Python cache ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# ── Application runtime data ───────────────────────────────────────────────
+# The SQLite database is generated at runtime — do not commit it
+network.db
+network.db-wal
+network.db-shm
+
+# ── Logs ───────────────────────────────────────────────────────────────────
+*.log
+
+# ── OS / editor noise ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
